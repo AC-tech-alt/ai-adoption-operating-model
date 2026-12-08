@@ -2,7 +2,7 @@
 
 A worked example: embedding AI into executive reporting and review workflows so it changes how the work gets done, not just how the demo looks. It covers the operating model and the technical controls underneath it: architecture, evaluation, risk tiers, and monitoring.
 
-**Status:** early / worked example. This is a stress-test-me framework, not a finished standard. Push on it.
+**Status:** worked example. A framework meant to be tested against real initiatives; feedback is welcome.
 
 ## The problem in one line
 
